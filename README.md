@@ -103,3 +103,10 @@ how `fd` is put together, `fdlite` is a cheaper place to start.
 ## License
 
 MIT © SEN 合同会社
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/fdlite/
+- 📝 dev.to: https://dev.to/sendotltd/reimplementing-fd-in-500-lines-of-rust-and-what-i-learned-about-the-crates-it-stands-on-54k8
+<!-- /sen-publish:links -->
